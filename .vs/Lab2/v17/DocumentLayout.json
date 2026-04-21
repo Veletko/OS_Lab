@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental.tests\\boundarytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|solutionrelative:sportequipmentrental.tests\\boundarytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental.tests\\additionalservicestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|solutionrelative:sportequipmentrental.tests\\additionalservicestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental.tests\\equipmentrentalcalculatorcoveragetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|solutionrelative:sportequipmentrental.tests\\equipmentrentalcalculatorcoveragetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental.tests\\positivetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|solutionrelative:sportequipmentrental.tests\\positivetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental.tests\\negativetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|solutionrelative:sportequipmentrental.tests\\negativetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental.tests\\mockverificationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|solutionrelative:sportequipmentrental.tests\\mockverificationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental.tests\\discountcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|solutionrelative:sportequipmentrental.tests\\discountcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4A3D67-B367-5B3A-0E0F-BF97B5EBF611}|SportEquipmentRental\\SportEquipmentRental.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental\\services\\equipmentrentalcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4A3D67-B367-5B3A-0E0F-BF97B5EBF611}|SportEquipmentRental\\SportEquipmentRental.csproj|solutionrelative:sportequipmentrental\\services\\equipmentrentalcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4A3D67-B367-5B3A-0E0F-BF97B5EBF611}|SportEquipmentRental\\SportEquipmentRental.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental\\stubs\\fixeddepositservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4A3D67-B367-5B3A-0E0F-BF97B5EBF611}|SportEquipmentRental\\SportEquipmentRental.csproj|solutionrelative:sportequipmentrental\\stubs\\fixeddepositservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4A3D67-B367-5B3A-0E0F-BF97B5EBF611}|SportEquipmentRental\\SportEquipmentRental.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental\\models\\rentalorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4A3D67-B367-5B3A-0E0F-BF97B5EBF611}|SportEquipmentRental\\SportEquipmentRental.csproj|solutionrelative:sportequipmentrental\\models\\rentalorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental.tests\\sportequipmentrental.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FA2970B4-B76A-A8E9-D426-B5B8FD52FD95}|SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj|solutionrelative:sportequipmentrental.tests\\sportequipmentrental.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E}|SportEquipmentRental.Console\\SportEquipmentRental.Console.csproj|c:\\uni\\3curs\\2sem\\tiopo\\lab2\\sportequipmentrental.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E}|SportEquipmentRental.Console\\SportEquipmentRental.Console.csproj|solutionrelative:sportequipmentrental.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BoundaryTests.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\BoundaryTests.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental.Tests\\BoundaryTests.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\BoundaryTests.cs",
+              "RelativeToolTip": "SportEquipmentRental.Tests\\BoundaryTests.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:18:29.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EquipmentRentalCalculator.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental\\Services\\EquipmentRentalCalculator.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental\\Services\\EquipmentRentalCalculator.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental\\Services\\EquipmentRentalCalculator.cs",
+              "RelativeToolTip": "SportEquipmentRental\\Services\\EquipmentRentalCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:40:34.958Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MockVerificationTests.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\MockVerificationTests.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental.Tests\\MockVerificationTests.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\MockVerificationTests.cs",
+              "RelativeToolTip": "SportEquipmentRental.Tests\\MockVerificationTests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T16:10:31.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NegativeTests.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\NegativeTests.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental.Tests\\NegativeTests.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\NegativeTests.cs",
+              "RelativeToolTip": "SportEquipmentRental.Tests\\NegativeTests.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T10:32:26.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdditionalServicesTests.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\AdditionalServicesTests.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental.Tests\\AdditionalServicesTests.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\AdditionalServicesTests.cs",
+              "RelativeToolTip": "SportEquipmentRental.Tests\\AdditionalServicesTests.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:18:10.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DiscountCalculatorTests.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\DiscountCalculatorTests.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental.Tests\\DiscountCalculatorTests.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\DiscountCalculatorTests.cs",
+              "RelativeToolTip": "SportEquipmentRental.Tests\\DiscountCalculatorTests.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T10:29:47.929Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EquipmentRentalCalculatorCoverageTests.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\EquipmentRentalCalculatorCoverageTests.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental.Tests\\EquipmentRentalCalculatorCoverageTests.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\EquipmentRentalCalculatorCoverageTests.cs",
+              "RelativeToolTip": "SportEquipmentRental.Tests\\EquipmentRentalCalculatorCoverageTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T10:45:04.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PositiveTests.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\PositiveTests.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental.Tests\\PositiveTests.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\PositiveTests.cs",
+              "RelativeToolTip": "SportEquipmentRental.Tests\\PositiveTests.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwC0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T16:10:39.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FixedDepositService.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental\\Stubs\\FixedDepositService.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental\\Stubs\\FixedDepositService.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental\\Stubs\\FixedDepositService.cs",
+              "RelativeToolTip": "SportEquipmentRental\\Stubs\\FixedDepositService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:40:11.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RentalOrder.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental\\Models\\RentalOrder.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental\\Models\\RentalOrder.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental\\Models\\RentalOrder.cs",
+              "RelativeToolTip": "SportEquipmentRental\\Models\\RentalOrder.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T10:03:02.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SportEquipmentRental.Tests.csproj",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj",
+              "RelativeDocumentMoniker": "SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj",
+              "RelativeToolTip": "SportEquipmentRental.Tests\\SportEquipmentRental.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-25T10:30:09.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Console\\Program.cs",
+              "RelativeDocumentMoniker": "SportEquipmentRental.Console\\Program.cs",
+              "ToolTip": "C:\\uni\\3curs\\2sem\\tiopo\\Lab2\\SportEquipmentRental.Console\\Program.cs",
+              "RelativeToolTip": "SportEquipmentRental.Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T10:27:04.173Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

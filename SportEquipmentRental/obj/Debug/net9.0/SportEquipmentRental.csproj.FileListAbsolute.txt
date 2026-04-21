@@ -1,0 +1,11 @@
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\bin\Debug\net9.0\SportEquipmentRental.deps.json
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\bin\Debug\net9.0\SportEquipmentRental.dll
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\bin\Debug\net9.0\SportEquipmentRental.pdb
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\obj\Debug\net9.0\SportEquipmentRental.GeneratedMSBuildEditorConfig.editorconfig
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\obj\Debug\net9.0\SportEquipmentRental.AssemblyInfoInputs.cache
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\obj\Debug\net9.0\SportEquipmentRental.AssemblyInfo.cs
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\obj\Debug\net9.0\SportEquipmentRental.csproj.CoreCompileInputs.cache
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\obj\Debug\net9.0\SportEquipmentRental.dll
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\obj\Debug\net9.0\refint\SportEquipmentRental.dll
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\obj\Debug\net9.0\SportEquipmentRental.pdb
+C:\uni\3curs\2sem\tiopo\Lab2\SportEquipmentRental\obj\Debug\net9.0\ref\SportEquipmentRental.dll
